@@ -1,6 +1,6 @@
 Welcome to the franciscorabolini-st wiki!
 
-# MongoDB Compass - Install Guide
+# MongoDB Compass - Installation Guide
 
 ## Download MongoDB Compass 
 
